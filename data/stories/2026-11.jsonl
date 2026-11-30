@@ -199,7 +199,7 @@
 {"id": "ca1d01570578", "title": "Gaza students win visa battle for Ireland", "first_seen": "2026-11-23T15:17:59Z", "last_seen": "2026-11-23T15:17:59Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "55f745ca3b15", "title": "Ex-Mossad chief says Israel foiled Swift plot", "first_seen": "2026-11-23T16:45:37Z", "last_seen": "2026-11-23T23:45:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c91b68283b5f", "title": "Netanyahus used Packer's mansion as residence", "first_seen": "2026-11-23T18:45:38Z", "last_seen": "2026-11-23T20:45:38Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "fae44a31e9cd", "title": "Netanyahu rival clashes over Iran strikes", "first_seen": "2026-11-23T19:45:37Z", "last_seen": "2026-11-24T10:45:36Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "fae44a31e9cd", "title": "Netanyahu rival clashes over Iran strikes", "first_seen": "2026-11-23T19:45:37Z", "last_seen": "2026-11-30T11:28:48Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "08bc41358f45", "title": "Palestinian peace student detained without charge", "first_seen": "2026-11-23T19:45:37Z", "last_seen": "2026-11-25T03:45:35Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5c9cb1cce4fb", "title": "Israeli Miss Universe contestant booed over peace cape", "first_seen": "2026-11-23T20:45:38Z", "last_seen": "2026-11-23T20:45:38Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "05f4453dd02d", "title": "Syrians express readiness for peace with Israel", "first_seen": "2026-11-23T20:45:38Z", "last_seen": "2026-11-23T20:45:38Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -215,7 +215,7 @@
 {"id": "7bfe979e7d7d", "title": "Netanyahu wins legal boost in corruption case", "first_seen": "2026-11-25T13:45:40Z", "last_seen": "2026-11-27T09:45:39Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "1e4b8151b310", "title": "Herzog awards BHL presidential medal of honor", "first_seen": "2026-11-25T13:45:40Z", "last_seen": "2026-11-25T13:45:40Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "096116ca6b6b", "title": "Gaza life returns to normalcy amid aid debate", "first_seen": "2026-11-25T14:45:36Z", "last_seen": "2026-11-27T22:45:37Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "7b6d0f982d92", "title": "Opposition gains ground to oust Netanyahu", "first_seen": "2026-11-25T18:45:40Z", "last_seen": "2026-11-26T04:45:55Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "7b6d0f982d92", "title": "Opposition gains ground to oust Netanyahu", "first_seen": "2026-11-25T18:45:40Z", "last_seen": "2026-11-30T11:28:48Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "bf27121133c1", "title": "Columnist reflects on covering Gaza war", "first_seen": "2026-11-25T18:45:40Z", "last_seen": "2026-11-25T18:45:40Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9bf8e8538b5c", "title": "Ms. Rachel says she started swearing over Gaza", "first_seen": "2026-11-26T00:15:06Z", "last_seen": "2026-11-26T01:09:42Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "207733cbb27b", "title": "Clash at NYC Jewish deli 'Zionist' event", "first_seen": "2026-11-26T02:45:36Z", "last_seen": "2026-11-27T08:45:47Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -239,4 +239,5 @@
 {"id": "bc8dfba0884a", "title": "Antisemitism and Israel factor in Spanish election", "first_seen": "2026-11-29T11:45:40Z", "last_seen": "2026-11-29T11:45:40Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c2232d874287", "title": "Israel seeks death penalty for settler's murder", "first_seen": "2026-11-29T19:11:05Z", "last_seen": "2026-11-30T10:36:35Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7bb0b82337cc", "title": "Young US Jews distancing from Israel", "first_seen": "2026-11-29T19:11:05Z", "last_seen": "2026-11-30T01:37:14Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "515f85aa7deb", "title": "Israel approves Gaza stabilization force deployment", "first_seen": "2026-11-30T01:37:14Z", "last_seen": "2026-11-30T10:36:35Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "515f85aa7deb", "title": "Israel approves Gaza stabilization force deployment", "first_seen": "2026-11-30T01:37:14Z", "last_seen": "2026-11-30T11:28:48Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "f3d11785e93f", "title": "Trump convenes Board of Peace for Gaza", "first_seen": "2026-11-30T11:28:48Z", "last_seen": "2026-11-30T11:28:48Z", "model": "claude-sonnet-5", "cv": "c1"}
