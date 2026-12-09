@@ -20,7 +20,7 @@
 {"id": "2f3fa348b9ae", "title": "Rome meeting with Israeli author canceled", "first_seen": "2026-12-04T09:17:20Z", "last_seen": "2026-12-04T09:17:20Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "1e6c94f04670", "title": "Swedish activist Malm expelled after Paris arrest", "first_seen": "2026-12-04T18:19:49Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c59741f1e968", "title": "Gaza dispute at Greens party conference", "first_seen": "2026-12-05T01:19:31Z", "last_seen": "2026-12-05T01:19:31Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-09T11:13:19Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "8f37826214f3", "title": "UK Foreign Office accused of airbrushing Hamas rapes", "first_seen": "2026-12-06T01:12:51Z", "last_seen": "2026-12-06T01:12:51Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "71f53f3e416a", "title": "Hamas used Gaza aid warehouse as base", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-06T09:26:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4273e58cfd29", "title": "Israel kills Hamas military chief in Gaza strike", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -48,3 +48,7 @@
 {"id": "9652b3b36f84", "title": "Water as weapon in global conflicts", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "db51b1d78aa9", "title": "Palestinians risk lives crossing Israel's wall for work", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "3c3ee87e106b", "title": "Opinion on dehumanization of Palestinians", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "0ac2539b10d3", "title": "Hamas reasserts control through threats in Gaza", "first_seen": "2026-12-09T11:13:19Z", "last_seen": "2026-12-09T11:13:19Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "8aae13506d3e", "title": "Knesset repeals part of judicial overhaul", "first_seen": "2026-12-09T11:13:19Z", "last_seen": "2026-12-09T11:13:19Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "02ccf1e9ff09", "title": "Pistoia nativity scene for Gaza sparks debate", "first_seen": "2026-12-09T11:13:19Z", "last_seen": "2026-12-09T11:13:19Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "a43ac3ad6834", "title": "Gaza remnants reportedly for sale", "first_seen": "2026-12-09T11:13:19Z", "last_seen": "2026-12-09T11:13:19Z", "model": "claude-sonnet-5", "cv": "c1"}
