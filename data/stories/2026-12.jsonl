@@ -20,7 +20,7 @@
 {"id": "2f3fa348b9ae", "title": "Rome meeting with Israeli author canceled", "first_seen": "2026-12-04T09:17:20Z", "last_seen": "2026-12-04T09:17:20Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "1e6c94f04670", "title": "Swedish activist Malm expelled after Paris arrest", "first_seen": "2026-12-04T18:19:49Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c59741f1e968", "title": "Gaza dispute at Greens party conference", "first_seen": "2026-12-05T01:19:31Z", "last_seen": "2026-12-05T01:19:31Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-12T03:17:06Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "8f37826214f3", "title": "UK Foreign Office accused of airbrushing Hamas rapes", "first_seen": "2026-12-06T01:12:51Z", "last_seen": "2026-12-06T01:12:51Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "71f53f3e416a", "title": "Hamas used Gaza aid warehouse as base", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-06T09:26:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4273e58cfd29", "title": "Israel kills Hamas military chief in Gaza strike", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -33,7 +33,7 @@
 {"id": "75250dd32ba3", "title": "Ultra-orthodox draft exemption dispute in Israel", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-10T02:55:31Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4b81975ad227", "title": "Palestinian nativity scene sparks controversy in Italy", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-07T08:56:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "80cd494f7937", "title": "Mattarella compares Gaza and Ukraine suffering", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-07T11:26:50Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "cac76ff0d4d3", "title": "Analysis of Netanyahu's strategic failures since October 7", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-07T11:26:50Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "cac76ff0d4d3", "title": "Analysis of Netanyahu's strategic failures since October 7", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "396b00b3502d", "title": "Israel tops global flourishing survey", "first_seen": "2026-12-07T23:14:55Z", "last_seen": "2026-12-07T23:14:55Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "081d187d2098", "title": "Europe's shifting right wing and Israeli politics", "first_seen": "2026-12-07T23:14:55Z", "last_seen": "2026-12-08T13:07:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "59bd3c084a77", "title": "Eisenkot visits son's grave in Gaza", "first_seen": "2026-12-07T23:14:55Z", "last_seen": "2026-12-07T23:14:55Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -54,16 +54,20 @@
 {"id": "a43ac3ad6834", "title": "Gaza remnants reportedly for sale", "first_seen": "2026-12-09T11:13:19Z", "last_seen": "2026-12-09T11:13:19Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "2bd253d87f0a", "title": "Gazans face floods amid ruins", "first_seen": "2026-12-09T21:39:26Z", "last_seen": "2026-12-09T21:39:26Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "b16bda9b9566", "title": "Winnipeg man probed for Hamas crypto support", "first_seen": "2026-12-09T21:39:26Z", "last_seen": "2026-12-09T21:39:26Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "b33b724bc602", "title": "Profile of Gadi Eisenkot as likely PM", "first_seen": "2026-12-10T02:55:31Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "b33b724bc602", "title": "Profile of Gadi Eisenkot as likely PM", "first_seen": "2026-12-10T02:55:31Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "cfed57be2996", "title": "Debate over Palestinian 'war on Christmas'", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "420990ad1a48", "title": "Israel accuses Navi Pillay of bias", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9e62aea7762e", "title": "Columnist disputes genocide accusations against Israel", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "5ea0f0ef9159", "title": "Eisenkot replaces Netanyahu as Israel's PM", "first_seen": "2026-12-11T04:42:45Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "5ea0f0ef9159", "title": "Eisenkot replaces Netanyahu as Israel's PM", "first_seen": "2026-12-11T04:42:45Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fded77532b8c", "title": "New Israeli government vows to curb settler violence", "first_seen": "2026-12-11T09:08:59Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "780c7053916c", "title": "Trump welcomes Eisenkot as new Israeli leader", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "780c7053916c", "title": "Trump welcomes Eisenkot as new Israeli leader", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7b2ff4a7c690", "title": "Assessment of Hamas's military strength in Gaza", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "842fca0e35ab", "title": "New Israeli foreign minister Lapid meets Kallas", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7e3c331daa1a", "title": "Israeli strikes kill 10 in Gaza Strip", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-12T03:17:06Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4dbc8fd7f610", "title": "Lebanese militia figure's ties to Hezbollah", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "cb38277ded09", "title": "Controversy over Nakba resource guide in Canada", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "14520e310f45", "title": "Trump ties Saudi nuclear deal to Israel", "first_seen": "2026-12-12T03:17:06Z", "last_seen": "2026-12-12T03:17:06Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "39e56bc3d7ce", "title": "Baby rescued after strike kills Gaza mother", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "1b08b2236c9e", "title": "Diverse Jewish heritage in new Israeli cabinet", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "e5289ed1dbb8", "title": "Profiles of new Israeli cabinet ministers", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "f9d1d508d151", "title": "Arab political role in new Israeli government", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
