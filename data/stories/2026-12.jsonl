@@ -30,7 +30,7 @@
 {"id": "521c1ab1723c", "title": "Police order protester to alter Palestine Action poster", "first_seen": "2026-12-07T00:36:15Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "b3284ff4293e", "title": "Israel warns about chemical weapons in Iran", "first_seen": "2026-12-07T00:36:15Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "b0a846233507", "title": "Survey on Gen Z views of Israel-Palestinians", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-07T08:56:47Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "75250dd32ba3", "title": "Ultra-orthodox draft exemption dispute in Israel", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "75250dd32ba3", "title": "Ultra-orthodox draft exemption dispute in Israel", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4b81975ad227", "title": "Palestinian nativity scene sparks controversy in Italy", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-07T08:56:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "80cd494f7937", "title": "Mattarella compares Gaza and Ukraine suffering", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-07T11:26:50Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "cac76ff0d4d3", "title": "Analysis of Netanyahu's strategic failures since October 7", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -44,7 +44,7 @@
 {"id": "8a883de64b07", "title": "Conte defends deputy over Hamas supporter invite", "first_seen": "2026-12-08T13:07:04Z", "last_seen": "2026-12-08T13:07:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "aaea104871f6", "title": "Canada's Governor General speaks out on Gaza", "first_seen": "2026-12-08T13:07:04Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f0a6f064b7bf", "title": "Israel urges Canada to combat antisemitism", "first_seen": "2026-12-08T13:07:04Z", "last_seen": "2026-12-08T13:07:04Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "83bc4c28f379", "title": "Eisenkot pledges inquiry into October 7 attack", "first_seen": "2026-12-08T20:50:06Z", "last_seen": "2026-12-08T20:50:06Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "83bc4c28f379", "title": "Eisenkot pledges inquiry into October 7 attack", "first_seen": "2026-12-08T20:50:06Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9652b3b36f84", "title": "Water as weapon in global conflicts", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "db51b1d78aa9", "title": "Palestinians risk lives crossing Israel's wall for work", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "3c3ee87e106b", "title": "Opinion on dehumanization of Palestinians", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -58,9 +58,9 @@
 {"id": "cfed57be2996", "title": "Debate over Palestinian 'war on Christmas'", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "420990ad1a48", "title": "Israel accuses Navi Pillay of bias", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9e62aea7762e", "title": "Columnist disputes genocide accusations against Israel", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "5ea0f0ef9159", "title": "Eisenkot replaces Netanyahu as Israel's PM", "first_seen": "2026-12-11T04:42:45Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "5ea0f0ef9159", "title": "Eisenkot replaces Netanyahu as Israel's PM", "first_seen": "2026-12-11T04:42:45Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fded77532b8c", "title": "New Israeli government vows to curb settler violence", "first_seen": "2026-12-11T09:08:59Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "780c7053916c", "title": "Trump welcomes Eisenkot as new Israeli leader", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "780c7053916c", "title": "Trump welcomes Eisenkot as new Israeli leader", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7b2ff4a7c690", "title": "Assessment of Hamas's military strength in Gaza", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "842fca0e35ab", "title": "New Israeli foreign minister Lapid meets Kallas", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7e3c331daa1a", "title": "Israeli strikes kill 10 in Gaza Strip", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-12T03:17:06Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -72,7 +72,7 @@
 {"id": "e5289ed1dbb8", "title": "Profiles of new Israeli cabinet ministers", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f9d1d508d151", "title": "Arab political role in new Israeli government", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "0deb8fc5e2f3", "title": "Baby born with birth defects in Gaza", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "c7caca9ce066", "title": "EU weighs relations with new Israeli government", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "c7caca9ce066", "title": "EU weighs relations with new Israeli government", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "de9b62a25abc", "title": "New Israeli defense minister seeks US cooperation", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "dcfe8feab073", "title": "Recovering and burying dead in Gaza ruins", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "91a2f5cedffb", "title": "Grieving mothers reflect on Israel's losses", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -80,3 +80,11 @@
 {"id": "79d0a5f07f2c", "title": "Morocco balances Israel ties and Gaza aid", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c5668f343122", "title": "Boldrini joins campaign for Israel boycott", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "587febf09202", "title": "Rival rallies over Israel's new government", "first_seen": "2026-12-13T08:31:19Z", "last_seen": "2026-12-13T08:31:19Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "9980653726d9", "title": "Eisenkot to meet Trump at Mar-a-Lago", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "00c8c5a81586", "title": "New Israeli FM Lapid vows diplomatic reset", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "763f4319e3f6", "title": "US Democrats welcome Netanyahu's ouster", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "102297b97cee", "title": "Commentary disputes Mearsheimer's Gaza views", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "e541feb7e707", "title": "Protester charged over Amess statue incident", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "13564c63a964", "title": "Israel restores ambassadors to Spain, Ireland", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "7df2ad9810a4", "title": "Israeli gunfire kills four in Gaza", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "fa25082c6383", "title": "Lapid rules out two-state solution", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
