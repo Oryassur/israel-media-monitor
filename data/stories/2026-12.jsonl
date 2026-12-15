@@ -20,7 +20,7 @@
 {"id": "2f3fa348b9ae", "title": "Rome meeting with Israeli author canceled", "first_seen": "2026-12-04T09:17:20Z", "last_seen": "2026-12-04T09:17:20Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "1e6c94f04670", "title": "Swedish activist Malm expelled after Paris arrest", "first_seen": "2026-12-04T18:19:49Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c59741f1e968", "title": "Gaza dispute at Greens party conference", "first_seen": "2026-12-05T01:19:31Z", "last_seen": "2026-12-05T01:19:31Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-14T00:47:20Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "8f37826214f3", "title": "UK Foreign Office accused of airbrushing Hamas rapes", "first_seen": "2026-12-06T01:12:51Z", "last_seen": "2026-12-06T01:12:51Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "71f53f3e416a", "title": "Hamas used Gaza aid warehouse as base", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-06T09:26:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4273e58cfd29", "title": "Israel kills Hamas military chief in Gaza strike", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -44,7 +44,7 @@
 {"id": "8a883de64b07", "title": "Conte defends deputy over Hamas supporter invite", "first_seen": "2026-12-08T13:07:04Z", "last_seen": "2026-12-08T13:07:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "aaea104871f6", "title": "Canada's Governor General speaks out on Gaza", "first_seen": "2026-12-08T13:07:04Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f0a6f064b7bf", "title": "Israel urges Canada to combat antisemitism", "first_seen": "2026-12-08T13:07:04Z", "last_seen": "2026-12-08T13:07:04Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "83bc4c28f379", "title": "Eisenkot pledges inquiry into October 7 attack", "first_seen": "2026-12-08T20:50:06Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "83bc4c28f379", "title": "Eisenkot pledges inquiry into October 7 attack", "first_seen": "2026-12-08T20:50:06Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9652b3b36f84", "title": "Water as weapon in global conflicts", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "db51b1d78aa9", "title": "Palestinians risk lives crossing Israel's wall for work", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "3c3ee87e106b", "title": "Opinion on dehumanization of Palestinians", "first_seen": "2026-12-09T06:06:22Z", "last_seen": "2026-12-09T06:06:22Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -58,9 +58,9 @@
 {"id": "cfed57be2996", "title": "Debate over Palestinian 'war on Christmas'", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "420990ad1a48", "title": "Israel accuses Navi Pillay of bias", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9e62aea7762e", "title": "Columnist disputes genocide accusations against Israel", "first_seen": "2026-12-10T17:59:12Z", "last_seen": "2026-12-10T17:59:12Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "5ea0f0ef9159", "title": "Eisenkot replaces Netanyahu as Israel's PM", "first_seen": "2026-12-11T04:42:45Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "5ea0f0ef9159", "title": "Eisenkot replaces Netanyahu as Israel's PM", "first_seen": "2026-12-11T04:42:45Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fded77532b8c", "title": "New Israeli government vows to curb settler violence", "first_seen": "2026-12-11T09:08:59Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "780c7053916c", "title": "Trump welcomes Eisenkot as new Israeli leader", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "780c7053916c", "title": "Trump welcomes Eisenkot as new Israeli leader", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7b2ff4a7c690", "title": "Assessment of Hamas's military strength in Gaza", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "842fca0e35ab", "title": "New Israeli foreign minister Lapid meets Kallas", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-14T15:33:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7e3c331daa1a", "title": "Israeli strikes kill 10 in Gaza Strip", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-12T03:17:06Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -103,4 +103,5 @@
 {"id": "b71be267ceaf", "title": "Morocco appoints first ambassador to Israel", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "6dc5d4ec1211", "title": "French MEP sanctioned over Israeli flag removal", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5f1383e21a03", "title": "Eisenkot's Gaza strategy and approach", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "f3a4b0b366c5", "title": "Israel strikes Hezbollah weapons facility in Lebanon", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "f3a4b0b366c5", "title": "Israel strikes Hezbollah weapons facility in Lebanon", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "5c4b4a542f9b", "title": "Debate over ending Hamas rule in Gaza", "first_seen": "2026-12-15T12:36:43Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
