@@ -30,7 +30,7 @@
 {"id": "521c1ab1723c", "title": "Police order protester to alter Palestine Action poster", "first_seen": "2026-12-07T00:36:15Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "b3284ff4293e", "title": "Israel warns about chemical weapons in Iran", "first_seen": "2026-12-07T00:36:15Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "b0a846233507", "title": "Survey on Gen Z views of Israel-Palestinians", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-07T08:56:47Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "75250dd32ba3", "title": "Ultra-orthodox draft exemption dispute in Israel", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-14T09:08:27Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "75250dd32ba3", "title": "Ultra-orthodox draft exemption dispute in Israel", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-17T16:54:20Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4b81975ad227", "title": "Palestinian nativity scene sparks controversy in Italy", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-07T08:56:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "80cd494f7937", "title": "Mattarella compares Gaza and Ukraine suffering", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-07T11:26:50Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "cac76ff0d4d3", "title": "Analysis of Netanyahu's strategic failures since October 7", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -116,10 +116,11 @@
 {"id": "d1b263a5f5c0", "title": "Netanyahu posts Terminator video vowing return", "first_seen": "2026-12-16T17:54:53Z", "last_seen": "2026-12-16T17:54:53Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "50f77143dd23", "title": "Israel restricts water access in West Bank village", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fd1d7669847f", "title": "Israeli president condemns anti-Christian violence to pope", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "ac252f0e3a6a", "title": "Israeli settlement construction continues despite new government", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-17T03:30:09Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "ac252f0e3a6a", "title": "Israeli settlement construction continues despite new government", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-17T16:54:20Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fd0f581454f0", "title": "German politician attends anti-Israel demonstration", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "db2ae8bb4238", "title": "Canada antisemitism plan criticized for ignoring anti-Zionism", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "3f36e8a45c63", "title": "Anti-Israel activists criticize incoming congresswoman and Mamdani", "first_seen": "2026-12-17T03:30:09Z", "last_seen": "2026-12-17T03:30:09Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7350c7ecd97d", "title": "RCMP ends war crime investigations", "first_seen": "2026-12-17T10:29:36Z", "last_seen": "2026-12-17T10:29:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "47e591d467c8", "title": "Netanyahu refuses to vacate PM residence", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-17T12:53:04Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "04d1748f86bd", "title": "Cardinal Pizzaballa enters Gaza for Christmas mass", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-17T12:53:04Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "04d1748f86bd", "title": "Cardinal Pizzaballa enters Gaza for Christmas mass", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-17T16:54:20Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "7471adca5c22", "title": "Israel and Germany sign arms deal", "first_seen": "2026-12-17T16:54:20Z", "last_seen": "2026-12-17T16:54:20Z", "model": "claude-sonnet-5", "cv": "c1"}
