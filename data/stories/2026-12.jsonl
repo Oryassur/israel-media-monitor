@@ -67,12 +67,12 @@
 {"id": "4dbc8fd7f610", "title": "Lebanese militia figure's ties to Hezbollah", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "cb38277ded09", "title": "Controversy over Nakba resource guide in Canada", "first_seen": "2026-12-11T22:21:29Z", "last_seen": "2026-12-11T22:21:29Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "14520e310f45", "title": "Trump ties Saudi nuclear deal to Israel", "first_seen": "2026-12-12T03:17:06Z", "last_seen": "2026-12-12T03:17:06Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "39e56bc3d7ce", "title": "Baby rescued after strike kills Gaza mother", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "39e56bc3d7ce", "title": "Baby rescued after strike kills Gaza mother", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "1b08b2236c9e", "title": "Diverse Jewish heritage in new Israeli cabinet", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "e5289ed1dbb8", "title": "Profiles of new Israeli cabinet ministers", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f9d1d508d151", "title": "Arab political role in new Israeli government", "first_seen": "2026-12-12T11:58:04Z", "last_seen": "2026-12-12T11:58:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "0deb8fc5e2f3", "title": "Baby born with birth defects in Gaza", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "c7caca9ce066", "title": "EU weighs relations with new Israeli government", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-16T03:08:58Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "c7caca9ce066", "title": "EU weighs relations with new Israeli government", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "de9b62a25abc", "title": "New Israeli defense minister seeks US cooperation", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "dcfe8feab073", "title": "Recovering and burying dead in Gaza ruins", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "91a2f5cedffb", "title": "Grieving mothers reflect on Israel's losses", "first_seen": "2026-12-12T19:31:11Z", "last_seen": "2026-12-12T19:31:11Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -81,7 +81,7 @@
 {"id": "c5668f343122", "title": "Boldrini joins campaign for Israel boycott", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "587febf09202", "title": "Rival rallies over Israel's new government", "first_seen": "2026-12-13T08:31:19Z", "last_seen": "2026-12-13T08:31:19Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9980653726d9", "title": "Eisenkot to meet Trump at Mar-a-Lago", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-14T15:33:28Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "00c8c5a81586", "title": "New Israeli FM Lapid vows diplomatic reset", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-17T18:22:00Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "00c8c5a81586", "title": "New Israeli FM Lapid vows diplomatic reset", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "763f4319e3f6", "title": "US Democrats welcome Netanyahu's ouster", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "102297b97cee", "title": "Commentary disputes Mearsheimer's Gaza views", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "e541feb7e707", "title": "Protester charged over Amess statue incident", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -123,5 +123,7 @@
 {"id": "7350c7ecd97d", "title": "RCMP ends war crime investigations", "first_seen": "2026-12-17T10:29:36Z", "last_seen": "2026-12-17T10:29:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "47e591d467c8", "title": "Netanyahu refuses to vacate PM residence", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-17T12:53:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "04d1748f86bd", "title": "Cardinal Pizzaballa enters Gaza for Christmas mass", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-17T18:22:00Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "7471adca5c22", "title": "Israel and Germany sign arms deal", "first_seen": "2026-12-17T16:54:20Z", "last_seen": "2026-12-17T18:22:00Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "7471adca5c22", "title": "Israel and Germany sign arms deal", "first_seen": "2026-12-17T16:54:20Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "09f6a13383d7", "title": "New Israeli government reverses Netanyahu policies", "first_seen": "2026-12-17T18:22:00Z", "last_seen": "2026-12-17T18:22:00Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "1b0773175962", "title": "Israeli spy honeypot scandal at White House", "first_seen": "2026-12-17T21:29:01Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "e599f4fcd7f3", "title": "Israel-Syria security deal negotiations", "first_seen": "2026-12-17T21:29:01Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
