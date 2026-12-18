@@ -33,7 +33,7 @@
 {"id": "75250dd32ba3", "title": "Ultra-orthodox draft exemption dispute in Israel", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-18T00:58:59Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4b81975ad227", "title": "Palestinian nativity scene sparks controversy in Italy", "first_seen": "2026-12-07T08:56:47Z", "last_seen": "2026-12-07T08:56:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "80cd494f7937", "title": "Mattarella compares Gaza and Ukraine suffering", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-07T11:26:50Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "cac76ff0d4d3", "title": "Analysis of Netanyahu's strategic failures since October 7", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-18T07:09:51Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "cac76ff0d4d3", "title": "Analysis of Netanyahu's strategic failures since October 7", "first_seen": "2026-12-07T11:26:50Z", "last_seen": "2026-12-18T19:14:25Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "396b00b3502d", "title": "Israel tops global flourishing survey", "first_seen": "2026-12-07T23:14:55Z", "last_seen": "2026-12-07T23:14:55Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "081d187d2098", "title": "Europe's shifting right wing and Israeli politics", "first_seen": "2026-12-07T23:14:55Z", "last_seen": "2026-12-08T13:07:04Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "59bd3c084a77", "title": "Eisenkot visits son's grave in Gaza", "first_seen": "2026-12-07T23:14:55Z", "last_seen": "2026-12-07T23:14:55Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -102,7 +102,7 @@
 {"id": "99b4219034a5", "title": "UK equality body on Greens Zionism motion", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "b71be267ceaf", "title": "Morocco appoints first ambassador to Israel", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "6dc5d4ec1211", "title": "French MEP sanctioned over Israeli flag removal", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "5f1383e21a03", "title": "Eisenkot's Gaza strategy and approach", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-18T09:27:21Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "5f1383e21a03", "title": "Eisenkot's Gaza strategy and approach", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-18T19:14:25Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f3a4b0b366c5", "title": "Israel strikes Hezbollah weapons facility in Lebanon", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5c4b4a542f9b", "title": "Debate over ending Hamas rule in Gaza", "first_seen": "2026-12-15T12:36:43Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7037389f9999", "title": "Ex-Hamas hostage dating former CNN anchor", "first_seen": "2026-12-16T03:08:58Z", "last_seen": "2026-12-16T03:08:58Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -135,3 +135,4 @@
 {"id": "be97ad303b28", "title": "French minister probes students' ties to Israeli army", "first_seen": "2026-12-18T09:27:21Z", "last_seen": "2026-12-18T09:27:21Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "74fbb38d7ebb", "title": "Trump team cites Hillary Clinton in Gaza talks", "first_seen": "2026-12-18T14:21:43Z", "last_seen": "2026-12-18T14:21:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "e42a6b0ebdbc", "title": "Politics clashes at football stadiums", "first_seen": "2026-12-18T16:12:04Z", "last_seen": "2026-12-18T16:12:04Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "9e9f5a5f341f", "title": "Israel uses wastewater to restore bird habitats", "first_seen": "2026-12-18T19:14:25Z", "last_seen": "2026-12-18T19:14:25Z", "model": "claude-sonnet-5", "cv": "c1"}
