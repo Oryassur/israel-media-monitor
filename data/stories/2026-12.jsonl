@@ -20,7 +20,7 @@
 {"id": "2f3fa348b9ae", "title": "Rome meeting with Israeli author canceled", "first_seen": "2026-12-04T09:17:20Z", "last_seen": "2026-12-04T09:17:20Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "1e6c94f04670", "title": "Swedish activist Malm expelled after Paris arrest", "first_seen": "2026-12-04T18:19:49Z", "last_seen": "2026-12-16T03:08:58Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c59741f1e968", "title": "Gaza dispute at Greens party conference", "first_seen": "2026-12-05T01:19:31Z", "last_seen": "2026-12-05T01:19:31Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "c6b9d891a007", "title": "Political mood shifts in Israel", "first_seen": "2026-12-05T09:45:12Z", "last_seen": "2026-12-18T14:21:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "8f37826214f3", "title": "UK Foreign Office accused of airbrushing Hamas rapes", "first_seen": "2026-12-06T01:12:51Z", "last_seen": "2026-12-06T01:12:51Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "71f53f3e416a", "title": "Hamas used Gaza aid warehouse as base", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-06T09:26:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "4273e58cfd29", "title": "Israel kills Hamas military chief in Gaza strike", "first_seen": "2026-12-06T09:26:47Z", "last_seen": "2026-12-07T00:36:15Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -116,7 +116,7 @@
 {"id": "d1b263a5f5c0", "title": "Netanyahu posts Terminator video vowing return", "first_seen": "2026-12-16T17:54:53Z", "last_seen": "2026-12-16T17:54:53Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "50f77143dd23", "title": "Israel restricts water access in West Bank village", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fd1d7669847f", "title": "Israeli president condemns anti-Christian violence to pope", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "ac252f0e3a6a", "title": "Israeli settlement construction continues despite new government", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-17T16:54:20Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "ac252f0e3a6a", "title": "Israeli settlement construction continues despite new government", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-18T14:21:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fd0f581454f0", "title": "German politician attends anti-Israel demonstration", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "db2ae8bb4238", "title": "Canada antisemitism plan criticized for ignoring anti-Zionism", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "3f36e8a45c63", "title": "Anti-Israel activists criticize incoming congresswoman and Mamdani", "first_seen": "2026-12-17T03:30:09Z", "last_seen": "2026-12-17T03:30:09Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -131,5 +131,6 @@
 {"id": "dd062d4c5463", "title": "Board of Peace to train Gaza police", "first_seen": "2026-12-18T02:11:17Z", "last_seen": "2026-12-18T09:27:21Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fbf1a94e19a9", "title": "Britain urges Israel to reinstate consulate", "first_seen": "2026-12-18T07:09:51Z", "last_seen": "2026-12-18T07:09:51Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c769a70aebe2", "title": "IDF fatal error tests Eisenkot-Trump ties", "first_seen": "2026-12-18T07:09:51Z", "last_seen": "2026-12-18T07:09:51Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "5239398a382a", "title": "Cold weather worsens respiratory illness in Gaza", "first_seen": "2026-12-18T09:27:21Z", "last_seen": "2026-12-18T09:27:21Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "5239398a382a", "title": "Cold weather worsens respiratory illness in Gaza", "first_seen": "2026-12-18T09:27:21Z", "last_seen": "2026-12-18T14:21:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "be97ad303b28", "title": "French minister probes students' ties to Israeli army", "first_seen": "2026-12-18T09:27:21Z", "last_seen": "2026-12-18T09:27:21Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "74fbb38d7ebb", "title": "Trump team cites Hillary Clinton in Gaza talks", "first_seen": "2026-12-18T14:21:43Z", "last_seen": "2026-12-18T14:21:43Z", "model": "claude-sonnet-5", "cv": "c1"}
