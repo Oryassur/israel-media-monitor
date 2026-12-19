@@ -108,11 +108,11 @@
 {"id": "7037389f9999", "title": "Ex-Hamas hostage dating former CNN anchor", "first_seen": "2026-12-16T03:08:58Z", "last_seen": "2026-12-16T03:08:58Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "8b18f3ea9f13", "title": "French peacekeepers patrol Israeli yellow line in Lebanon", "first_seen": "2026-12-16T03:08:58Z", "last_seen": "2026-12-16T03:08:58Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "e0a55c7f649e", "title": "Suspected Gaza rubble debris unloaded at Brindisi", "first_seen": "2026-12-16T03:08:58Z", "last_seen": "2026-12-18T02:11:17Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "f8ba9f0fea58", "title": "Eisenkot vows crackdown on anti-Arab violence", "first_seen": "2026-12-16T14:49:49Z", "last_seen": "2026-12-16T17:54:53Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "f8ba9f0fea58", "title": "Eisenkot vows crackdown on anti-Arab violence", "first_seen": "2026-12-16T14:49:49Z", "last_seen": "2026-12-19T18:20:06Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f896b13506d6", "title": "Palestinian woman may lead United Nations", "first_seen": "2026-12-16T14:49:49Z", "last_seen": "2026-12-16T14:49:49Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5f4edf4891bd", "title": "Hamas accused of stealing Gaza aid", "first_seen": "2026-12-16T14:49:49Z", "last_seen": "2026-12-16T14:49:49Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "efa4bba84db3", "title": "BBC removes slain Gaza journalists from list", "first_seen": "2026-12-16T14:49:49Z", "last_seen": "2026-12-18T09:27:21Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "8b40bbeedfc0", "title": "Israeli strike kills UN peacekeepers in Syria", "first_seen": "2026-12-16T17:54:53Z", "last_seen": "2026-12-17T10:29:36Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "8b40bbeedfc0", "title": "Israeli strike kills UN peacekeepers in Syria", "first_seen": "2026-12-16T17:54:53Z", "last_seen": "2026-12-19T18:20:06Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "d1b263a5f5c0", "title": "Netanyahu posts Terminator video vowing return", "first_seen": "2026-12-16T17:54:53Z", "last_seen": "2026-12-16T17:54:53Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "50f77143dd23", "title": "Israel restricts water access in West Bank village", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fd1d7669847f", "title": "Israeli president condemns anti-Christian violence to pope", "first_seen": "2026-12-16T22:45:24Z", "last_seen": "2026-12-16T22:45:24Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -143,3 +143,4 @@
 {"id": "759a538d604e", "title": "Report on destroyed villages in southern Lebanon", "first_seen": "2026-12-19T13:09:21Z", "last_seen": "2026-12-19T13:09:21Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "08fc22721d88", "title": "Journalists explore Israel's biblical heartland", "first_seen": "2026-12-19T14:38:47Z", "last_seen": "2026-12-19T14:38:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5d8b818c37ea", "title": "Young settlers advance 'hilltop girls' movement", "first_seen": "2026-12-19T14:38:47Z", "last_seen": "2026-12-19T14:38:47Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "dea2966eaeba", "title": "Israel restricts Palestinian banks in West Bank", "first_seen": "2026-12-19T18:20:06Z", "last_seen": "2026-12-19T18:20:06Z", "model": "claude-sonnet-5", "cv": "c1"}
