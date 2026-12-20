@@ -79,7 +79,7 @@
 {"id": "715b876cd6f2", "title": "Israelis celebrate hostages' return from Gaza", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "79d0a5f07f2c", "title": "Morocco balances Israel ties and Gaza aid", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c5668f343122", "title": "Boldrini joins campaign for Israel boycott", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "587febf09202", "title": "Rival rallies over Israel's new government", "first_seen": "2026-12-13T08:31:19Z", "last_seen": "2026-12-20T13:44:48Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "587febf09202", "title": "Rival rallies over Israel's new government", "first_seen": "2026-12-13T08:31:19Z", "last_seen": "2026-12-20T18:16:51Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9980653726d9", "title": "Eisenkot to meet Trump at Mar-a-Lago", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-14T15:33:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "00c8c5a81586", "title": "New Israeli FM Lapid vows diplomatic reset", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "763f4319e3f6", "title": "US Democrats welcome Netanyahu's ouster", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -100,7 +100,7 @@
 {"id": "1015229dcb72", "title": "Pro-Israel charity faces CRA revocation", "first_seen": "2026-12-14T15:33:28Z", "last_seen": "2026-12-14T15:33:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "bdf77c4e9bb2", "title": "Ossoff's friendship with Israeli FM Lapid", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "99b4219034a5", "title": "UK equality body on Greens Zionism motion", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "b71be267ceaf", "title": "Morocco appoints first ambassador to Israel", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "b71be267ceaf", "title": "Morocco appoints first ambassador to Israel", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-20T18:16:51Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "6dc5d4ec1211", "title": "French MEP sanctioned over Israeli flag removal", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T07:00:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5f1383e21a03", "title": "Eisenkot's Gaza strategy and approach", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-20T13:13:58Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f3a4b0b366c5", "title": "Israel strikes Hezbollah weapons facility in Lebanon", "first_seen": "2026-12-15T07:00:43Z", "last_seen": "2026-12-15T12:36:43Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -149,3 +149,5 @@
 {"id": "62544a1f2856", "title": "Commentary on Palestinian Arabs in Israel", "first_seen": "2026-12-20T06:12:35Z", "last_seen": "2026-12-20T06:12:35Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "6f736e2e4450", "title": "Personal account recalls experience in Gaza", "first_seen": "2026-12-20T07:03:12Z", "last_seen": "2026-12-20T07:03:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "2ac6feb138f0", "title": "Ultra-orthodox women's freedom and family life", "first_seen": "2026-12-20T13:13:58Z", "last_seen": "2026-12-20T13:13:58Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "d43080b96e8d", "title": "French minister urges Israeli withdrawal from Lebanon", "first_seen": "2026-12-20T18:16:51Z", "last_seen": "2026-12-20T18:16:51Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "9c91c26a7376", "title": "Arson attack on Israeli store in Germany", "first_seen": "2026-12-20T18:16:51Z", "last_seen": "2026-12-20T18:16:51Z", "model": "claude-sonnet-5", "cv": "c1"}
