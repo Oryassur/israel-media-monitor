@@ -79,7 +79,7 @@
 {"id": "715b876cd6f2", "title": "Israelis celebrate hostages' return from Gaza", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "79d0a5f07f2c", "title": "Morocco balances Israel ties and Gaza aid", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c5668f343122", "title": "Boldrini joins campaign for Israel boycott", "first_seen": "2026-12-13T04:52:34Z", "last_seen": "2026-12-13T04:52:34Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "587febf09202", "title": "Rival rallies over Israel's new government", "first_seen": "2026-12-13T08:31:19Z", "last_seen": "2026-12-20T06:12:35Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "587febf09202", "title": "Rival rallies over Israel's new government", "first_seen": "2026-12-13T08:31:19Z", "last_seen": "2026-12-20T07:03:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9980653726d9", "title": "Eisenkot to meet Trump at Mar-a-Lago", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-14T15:33:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "00c8c5a81586", "title": "New Israeli FM Lapid vows diplomatic reset", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "763f4319e3f6", "title": "US Democrats welcome Netanyahu's ouster", "first_seen": "2026-12-13T20:18:28Z", "last_seen": "2026-12-13T20:18:28Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -145,5 +145,6 @@
 {"id": "5d8b818c37ea", "title": "Young settlers advance 'hilltop girls' movement", "first_seen": "2026-12-19T14:38:47Z", "last_seen": "2026-12-19T14:38:47Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "dea2966eaeba", "title": "Israel restricts Palestinian banks in West Bank", "first_seen": "2026-12-19T18:20:06Z", "last_seen": "2026-12-19T18:20:06Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "575c20aaf773", "title": "Israeli strike kills two in south Lebanon", "first_seen": "2026-12-19T19:16:12Z", "last_seen": "2026-12-19T19:16:12Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "ecad8ad56f4d", "title": "German minister condemns anti-Israel demonstrators", "first_seen": "2026-12-19T22:02:56Z", "last_seen": "2026-12-19T22:02:56Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "ecad8ad56f4d", "title": "German minister condemns anti-Israel demonstrators", "first_seen": "2026-12-19T22:02:56Z", "last_seen": "2026-12-20T07:03:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "62544a1f2856", "title": "Commentary on Palestinian Arabs in Israel", "first_seen": "2026-12-20T06:12:35Z", "last_seen": "2026-12-20T06:12:35Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "6f736e2e4450", "title": "Personal account recalls experience in Gaza", "first_seen": "2026-12-20T07:03:12Z", "last_seen": "2026-12-20T07:03:12Z", "model": "claude-sonnet-5", "cv": "c1"}
