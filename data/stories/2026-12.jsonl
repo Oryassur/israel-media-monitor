@@ -135,9 +135,9 @@
 {"id": "be97ad303b28", "title": "French minister probes students' ties to Israeli army", "first_seen": "2026-12-18T09:27:21Z", "last_seen": "2026-12-18T09:27:21Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "74fbb38d7ebb", "title": "Trump team cites Hillary Clinton in Gaza talks", "first_seen": "2026-12-18T14:21:43Z", "last_seen": "2026-12-18T14:21:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "e42a6b0ebdbc", "title": "Politics clashes at football stadiums", "first_seen": "2026-12-18T16:12:04Z", "last_seen": "2026-12-18T16:12:04Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "9e9f5a5f341f", "title": "Israel uses wastewater to restore bird habitats", "first_seen": "2026-12-18T19:14:25Z", "last_seen": "2026-12-18T19:14:25Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "9e9f5a5f341f", "title": "Israel uses wastewater to restore bird habitats", "first_seen": "2026-12-18T19:14:25Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9dcc4f9f0dc3", "title": "Dispute over Israeli flag at soccer field", "first_seen": "2026-12-18T21:06:11Z", "last_seen": "2026-12-18T21:06:11Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "57c890ae5f97", "title": "Trump administration bypasses Congress on Israel arms sale", "first_seen": "2026-12-19T02:36:57Z", "last_seen": "2026-12-19T22:30:37Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "57c890ae5f97", "title": "Trump administration bypasses Congress on Israel arms sale", "first_seen": "2026-12-19T02:36:57Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "951885bddd0c", "title": "Anti-Israel group rebukes Democrat over Jeffries speaker bid", "first_seen": "2026-12-19T13:09:21Z", "last_seen": "2026-12-19T13:09:21Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "843f68cce615", "title": "Israeli strike kills family members in Gaza", "first_seen": "2026-12-19T13:09:21Z", "last_seen": "2026-12-19T13:09:21Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "759a538d604e", "title": "Report on destroyed villages in southern Lebanon", "first_seen": "2026-12-19T13:09:21Z", "last_seen": "2026-12-19T13:09:21Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -149,10 +149,18 @@
 {"id": "62544a1f2856", "title": "Commentary on Palestinian Arabs in Israel", "first_seen": "2026-12-20T06:12:35Z", "last_seen": "2026-12-20T06:12:35Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "6f736e2e4450", "title": "Personal account recalls experience in Gaza", "first_seen": "2026-12-20T07:03:12Z", "last_seen": "2026-12-20T07:03:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "2ac6feb138f0", "title": "Ultra-orthodox women's freedom and family life", "first_seen": "2026-12-20T13:13:58Z", "last_seen": "2026-12-20T13:13:58Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "d43080b96e8d", "title": "French minister urges Israeli withdrawal from Lebanon", "first_seen": "2026-12-20T18:16:51Z", "last_seen": "2026-12-20T22:18:24Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "9c91c26a7376", "title": "Arson attack on Israeli store in Germany", "first_seen": "2026-12-20T18:16:51Z", "last_seen": "2026-12-20T22:47:05Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "d43080b96e8d", "title": "French minister urges Israeli withdrawal from Lebanon", "first_seen": "2026-12-20T18:16:51Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "9c91c26a7376", "title": "Arson attack on Israeli store in Germany", "first_seen": "2026-12-20T18:16:51Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "6165b75ef292", "title": "Israel drops crocodile prison guard plan", "first_seen": "2026-12-21T02:37:18Z", "last_seen": "2026-12-21T02:37:18Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "0e97a7c3fa63", "title": "Hezbollah chief demands US envoy expelled", "first_seen": "2026-12-21T08:46:43Z", "last_seen": "2026-12-21T08:46:43Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "ec2042b03cfa", "title": "French minister briefly enters Gaza", "first_seen": "2026-12-21T08:46:43Z", "last_seen": "2026-12-21T09:40:53Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "ec2042b03cfa", "title": "French minister briefly enters Gaza", "first_seen": "2026-12-21T08:46:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "a3d65be0ca0e", "title": "New city planned in Gaza", "first_seen": "2026-12-21T08:46:43Z", "last_seen": "2026-12-21T08:46:43Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "52eae566dab6", "title": "Italian party accused of Hamas ties", "first_seen": "2026-12-21T09:40:53Z", "last_seen": "2026-12-21T09:40:53Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "e7457d94f2c5", "title": "Netanyahu accuses government of scrapping Iran strike", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "978403ed4fdb", "title": "Actress defends Israel against common myths", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "e0f79d7154db", "title": "American Muslim politics debates Gaza focus", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "3ba3ecb5c0ac", "title": "Israel's new cabinet has record female representation", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "fed5ea5cc4a4", "title": "Leftists express solidarity with Palestinian activist", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "a9c6dfa08824", "title": "Israeli strike hits UN warehouse in Gaza", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "63af7d57003a", "title": "Israeli FM to meet Canadian counterpart Anand", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "8908af82cefa", "title": "Opinion: Jesus was a Jew in Israel", "first_seen": "2026-12-21T18:52:43Z", "last_seen": "2026-12-21T18:52:43Z", "model": "claude-sonnet-5", "cv": "c1"}
