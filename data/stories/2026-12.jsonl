@@ -122,7 +122,7 @@
 {"id": "3f36e8a45c63", "title": "Anti-Israel activists criticize incoming congresswoman and Mamdani", "first_seen": "2026-12-17T03:30:09Z", "last_seen": "2026-12-17T03:30:09Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7350c7ecd97d", "title": "RCMP ends war crime investigations", "first_seen": "2026-12-17T10:29:36Z", "last_seen": "2026-12-17T10:29:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "47e591d467c8", "title": "Netanyahu refuses to vacate PM residence", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-17T12:53:04Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "04d1748f86bd", "title": "Cardinal Pizzaballa enters Gaza for Christmas mass", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-25T06:55:24Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "04d1748f86bd", "title": "Cardinal Pizzaballa enters Gaza for Christmas mass", "first_seen": "2026-12-17T12:53:04Z", "last_seen": "2026-12-25T13:35:25Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "7471adca5c22", "title": "Israel and Germany sign arms deal", "first_seen": "2026-12-17T16:54:20Z", "last_seen": "2026-12-17T21:29:01Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "09f6a13383d7", "title": "New Israeli government reverses Netanyahu policies", "first_seen": "2026-12-17T18:22:00Z", "last_seen": "2026-12-17T18:22:00Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "1b0773175962", "title": "Israeli spy honeypot scandal at White House", "first_seen": "2026-12-17T21:29:01Z", "last_seen": "2026-12-17T22:45:54Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -189,3 +189,4 @@
 {"id": "12a93980f3dc", "title": "Ancient discovery found beneath Jerusalem", "first_seen": "2026-12-25T05:50:12Z", "last_seen": "2026-12-25T05:50:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "27fab2c9396f", "title": "Opinion urges end to Netanyahu's Gaza extremism", "first_seen": "2026-12-25T05:50:12Z", "last_seen": "2026-12-25T05:50:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "60c1ad5a9f20", "title": "Iran's energy crisis after US-Israel strikes", "first_seen": "2026-12-25T05:50:12Z", "last_seen": "2026-12-25T05:50:12Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "6f2a7a63afe2", "title": "Pope's Christmas message mourns Gaza, Ukraine, Sudan", "first_seen": "2026-12-25T13:35:25Z", "last_seen": "2026-12-25T13:35:25Z", "model": "claude-sonnet-5", "cv": "c1"}
