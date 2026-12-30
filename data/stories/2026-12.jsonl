@@ -197,7 +197,7 @@
 {"id": "1eac7aaad744", "title": "Israel accused of destroying Gaza's education system", "first_seen": "2026-12-26T05:43:28Z", "last_seen": "2026-12-26T05:43:28Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "56754667bdc2", "title": "Outrage over Israeli police selfie photo", "first_seen": "2026-12-26T12:52:48Z", "last_seen": "2026-12-26T12:52:48Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "2298eb630915", "title": "Controversy over Orvieto nativity scene depiction", "first_seen": "2026-12-26T12:52:48Z", "last_seen": "2026-12-26T12:52:48Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "c8369eab5c77", "title": "Houthi missile strikes hit Saudi Arabia", "first_seen": "2026-12-26T18:00:48Z", "last_seen": "2026-12-28T12:22:59Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "c8369eab5c77", "title": "Houthi missile strikes hit Saudi Arabia", "first_seen": "2026-12-26T18:00:48Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5476c64c52c5", "title": "Hamas warns of relocating operations in Europe", "first_seen": "2026-12-26T18:00:48Z", "last_seen": "2026-12-26T18:00:48Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "5564962cbfbb", "title": "Turkey protects Hamas chief from Israel", "first_seen": "2026-12-26T20:24:23Z", "last_seen": "2026-12-26T20:24:23Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "c59e0f8ad247", "title": "Pro-Palestinian protest at NY Christmas event", "first_seen": "2026-12-26T20:24:23Z", "last_seen": "2026-12-26T20:24:23Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -215,12 +215,14 @@
 {"id": "f47dc4a51cdf", "title": "Hezbollah rebuilds arms with Assad regime support", "first_seen": "2026-12-29T10:48:12Z", "last_seen": "2026-12-29T18:46:03Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "bbb6018fb559", "title": "Call for US-Israel ground invasion of Iran", "first_seen": "2026-12-29T13:56:13Z", "last_seen": "2026-12-29T13:56:13Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fd5db8825023", "title": "Iraq cracks down on Kataib Hezbollah", "first_seen": "2026-12-29T18:46:03Z", "last_seen": "2026-12-29T18:46:03Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "126e9b0bbf2a", "title": "Netanyahu refuses to vacate PM residence", "first_seen": "2026-12-29T18:46:03Z", "last_seen": "2026-12-30T16:00:13Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "126e9b0bbf2a", "title": "Netanyahu refuses to vacate PM residence", "first_seen": "2026-12-29T18:46:03Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "48597fab284d", "title": "Cuban flags seen at anti-ICE protests", "first_seen": "2026-12-29T21:31:24Z", "last_seen": "2026-12-29T21:31:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9da112f6d225", "title": "Fetterman joins Senate Foreign Relations Committee", "first_seen": "2026-12-29T21:31:24Z", "last_seen": "2026-12-29T21:31:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "a0ae37df29f9", "title": "Comparing Netanyahu and Eisenkot leadership styles", "first_seen": "2026-12-29T21:31:24Z", "last_seen": "2026-12-29T21:31:24Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "50b58047e2e2", "title": "Iranian drones in Cuba threaten Mar-a-Lago", "first_seen": "2026-12-30T00:29:37Z", "last_seen": "2026-12-30T17:59:11Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "230f4681a141", "title": "Canada court orders decision on Palestinian migrants", "first_seen": "2026-12-30T09:50:57Z", "last_seen": "2026-12-30T09:50:57Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "50b58047e2e2", "title": "Iranian drones in Cuba threaten Mar-a-Lago", "first_seen": "2026-12-30T00:29:37Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "230f4681a141", "title": "Canada court orders decision on Palestinian migrants", "first_seen": "2026-12-30T09:50:57Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "b66f5398a4e7", "title": "Greta Thunberg expresses support for Cuba", "first_seen": "2026-12-30T16:00:13Z", "last_seen": "2026-12-30T16:00:13Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "098f77959a86", "title": "Israel reconsiders meaning of pro-Israel identity", "first_seen": "2026-12-30T17:59:11Z", "last_seen": "2026-12-30T17:59:11Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "3230e60437fc", "title": "Flydubai co-pilot charged over Israel attack plot", "first_seen": "2026-12-30T17:59:11Z", "last_seen": "2026-12-30T17:59:11Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "3230e60437fc", "title": "Flydubai co-pilot charged over Israel attack plot", "first_seen": "2026-12-30T17:59:11Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "16fcb8fa8036", "title": "Schumer criticized for excluding anti-Israel senators", "first_seen": "2026-12-30T22:00:36Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "eca93593334e", "title": "Iran accuses Israel of killing scientist", "first_seen": "2026-12-30T22:00:36Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
