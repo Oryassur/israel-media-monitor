@@ -185,7 +185,7 @@
 {"id": "83b03c1976ba", "title": "Democrats' long-running reckoning with Israel", "first_seen": "2026-12-24T11:23:58Z", "last_seen": "2026-12-24T11:23:58Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "836d5278539a", "title": "Bethlehem Christmas scenes amid Israeli barrier", "first_seen": "2026-12-24T11:55:17Z", "last_seen": "2026-12-24T11:55:17Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "f80fb696848e", "title": "Hezbollah announces Christmas pause on protests", "first_seen": "2026-12-24T18:40:48Z", "last_seen": "2026-12-24T18:40:48Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "54e14f6a5810", "title": "Spain dismantles Hamas financing network", "first_seen": "2026-12-24T18:40:48Z", "last_seen": "2026-12-27T01:26:28Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "54e14f6a5810", "title": "Spain dismantles Hamas financing network", "first_seen": "2026-12-24T18:40:48Z", "last_seen": "2026-12-30T16:00:13Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "12a93980f3dc", "title": "Ancient discovery found beneath Jerusalem", "first_seen": "2026-12-25T05:50:12Z", "last_seen": "2026-12-25T05:50:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "27fab2c9396f", "title": "Opinion urges end to Netanyahu's Gaza extremism", "first_seen": "2026-12-25T05:50:12Z", "last_seen": "2026-12-25T05:50:12Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "60c1ad5a9f20", "title": "Iran's energy crisis after US-Israel strikes", "first_seen": "2026-12-25T05:50:12Z", "last_seen": "2026-12-25T05:50:12Z", "model": "claude-sonnet-5", "cv": "c1"}
@@ -215,9 +215,10 @@
 {"id": "f47dc4a51cdf", "title": "Hezbollah rebuilds arms with Assad regime support", "first_seen": "2026-12-29T10:48:12Z", "last_seen": "2026-12-29T18:46:03Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "bbb6018fb559", "title": "Call for US-Israel ground invasion of Iran", "first_seen": "2026-12-29T13:56:13Z", "last_seen": "2026-12-29T13:56:13Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "fd5db8825023", "title": "Iraq cracks down on Kataib Hezbollah", "first_seen": "2026-12-29T18:46:03Z", "last_seen": "2026-12-29T18:46:03Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "126e9b0bbf2a", "title": "Netanyahu refuses to vacate PM residence", "first_seen": "2026-12-29T18:46:03Z", "last_seen": "2026-12-30T07:50:57Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "126e9b0bbf2a", "title": "Netanyahu refuses to vacate PM residence", "first_seen": "2026-12-29T18:46:03Z", "last_seen": "2026-12-30T16:00:13Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "48597fab284d", "title": "Cuban flags seen at anti-ICE protests", "first_seen": "2026-12-29T21:31:24Z", "last_seen": "2026-12-29T21:31:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "9da112f6d225", "title": "Fetterman joins Senate Foreign Relations Committee", "first_seen": "2026-12-29T21:31:24Z", "last_seen": "2026-12-29T21:31:24Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "a0ae37df29f9", "title": "Comparing Netanyahu and Eisenkot leadership styles", "first_seen": "2026-12-29T21:31:24Z", "last_seen": "2026-12-29T21:31:24Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "50b58047e2e2", "title": "Iranian drones in Cuba threaten Mar-a-Lago", "first_seen": "2026-12-30T00:29:37Z", "last_seen": "2026-12-30T09:50:57Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "50b58047e2e2", "title": "Iranian drones in Cuba threaten Mar-a-Lago", "first_seen": "2026-12-30T00:29:37Z", "last_seen": "2026-12-30T16:00:13Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "230f4681a141", "title": "Canada court orders decision on Palestinian migrants", "first_seen": "2026-12-30T09:50:57Z", "last_seen": "2026-12-30T09:50:57Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "b66f5398a4e7", "title": "Greta Thunberg expresses support for Cuba", "first_seen": "2026-12-30T16:00:13Z", "last_seen": "2026-12-30T16:00:13Z", "model": "claude-sonnet-5", "cv": "c1"}
