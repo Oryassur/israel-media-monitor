@@ -226,4 +226,6 @@
 {"id": "3230e60437fc", "title": "Flydubai co-pilot charged over Israel attack plot", "first_seen": "2026-12-30T17:59:11Z", "last_seen": "2026-12-31T02:34:08Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "16fcb8fa8036", "title": "Schumer criticized for excluding anti-Israel senators", "first_seen": "2026-12-30T22:00:36Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
 {"id": "eca93593334e", "title": "Iran accuses Israel of killing scientist", "first_seen": "2026-12-30T22:00:36Z", "last_seen": "2026-12-30T22:00:36Z", "model": "claude-sonnet-5", "cv": "c1"}
-{"id": "a96ac02b8bc7", "title": "Israeli court calls settler attacks Jewish terrorism", "first_seen": "2026-12-30T23:59:08Z", "last_seen": "2026-12-30T23:59:08Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "a96ac02b8bc7", "title": "Israeli court calls settler attacks Jewish terrorism", "first_seen": "2026-12-30T23:59:08Z", "last_seen": "2026-12-31T07:16:24Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "27da3f9544f3", "title": "Opinion on US-Israel power politics", "first_seen": "2026-12-31T07:16:24Z", "last_seen": "2026-12-31T07:16:24Z", "model": "claude-sonnet-5", "cv": "c1"}
+{"id": "e592efaab3f9", "title": "Trump weighs military action against Iran", "first_seen": "2026-12-31T07:16:24Z", "last_seen": "2026-12-31T07:16:24Z", "model": "claude-sonnet-5", "cv": "c1"}
