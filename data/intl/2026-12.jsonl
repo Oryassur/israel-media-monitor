@@ -6341,3 +6341,39 @@
 {"ts": "2026-12-31T07:16:24Z", "source": "ctvnews", "total_w": 55, "intl_w": 13, "uncl_w": 0, "topics": {"us-politics": 6, "ukraine-russia": 3, "north-america": 2, "economy-global": 1, "china": 1}, "iv": "i3"}
 {"ts": "2026-12-31T07:16:24Z", "source": "nationalpost", "total_w": 55, "intl_w": 24, "uncl_w": 0, "topics": {"latin-america": 14, "china": 10}, "iv": "i3"}
 {"ts": "2026-12-31T07:16:24Z", "source": "ninenews", "total_w": 55, "intl_w": 7, "uncl_w": 0, "topics": {"asia-other": 4, "other": 3}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "nyt", "total_w": 52, "intl_w": 31, "uncl_w": 0, "topics": {"middle-east-other": 20, "china": 5, "latin-america": 5, "economy-global": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "nypost", "total_w": 55, "intl_w": 15, "uncl_w": 0, "topics": {"latin-america": 9, "middle-east-other": 6}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "cnn", "total_w": 55, "intl_w": 39, "uncl_w": 0, "topics": {"latin-america": 15, "asia-other": 5, "middle-east-other": 5, "economy-global": 5, "ukraine-russia": 6, "china": 2, "israel-gaza": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "foxnews", "total_w": 55, "intl_w": 14, "uncl_w": 0, "topics": {"latin-america": 6, "middle-east-other": 8}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "nbcnews", "total_w": 55, "intl_w": 32, "uncl_w": 0, "topics": {"europe-other": 13, "latin-america": 12, "middle-east-other": 5, "asia-other": 1, "uk-politics": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "newsweek", "total_w": 55, "intl_w": 22, "uncl_w": 0, "topics": {"ukraine-russia": 10, "latin-america": 11, "israel-gaza": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "csmonitor", "total_w": 55, "intl_w": 11, "uncl_w": 0, "topics": {"latin-america": 5, "other": 1, "middle-east-other": 3, "israel-gaza": 1, "ukraine-russia": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "washexaminer", "total_w": 55, "intl_w": 22, "uncl_w": 0, "topics": {"latin-america": 16, "china": 2, "uk-politics": 1, "ukraine-russia": 1, "middle-east-other": 1, "israel-gaza": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "bbc", "total_w": 55, "intl_w": 51, "uncl_w": 0, "topics": {"asia-other": 20, "latin-america": 6, "us-politics": 13, "ukraine-russia": 5, "china": 3, "europe-other": 3, "africa": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "thetimes", "total_w": 0, "intl_w": 0, "uncl_w": 0, "topics": {}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "dailymail", "total_w": 55, "intl_w": 15, "uncl_w": 0, "topics": {"us-politics": 10, "china": 3, "other": 1, "latin-america": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "independent", "total_w": 55, "intl_w": 52, "uncl_w": 0, "topics": {"latin-america": 25, "us-politics": 18, "china": 3, "economy-global": 3, "middle-east-other": 3}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "dw", "total_w": 55, "intl_w": 26, "uncl_w": 0, "topics": {"asia-other": 5, "middle-east-other": 5, "europe-other": 3, "china": 5, "us-politics": 4, "uk-politics": 1, "latin-america": 1, "eu-politics": 1, "economy-global": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "lemonde", "total_w": 55, "intl_w": 50, "uncl_w": 0, "topics": {"latin-america": 26, "ukraine-russia": 12, "eu-politics": 3, "climate": 6, "china": 1, "europe-other": 1, "us-politics": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "lefigaro", "total_w": 55, "intl_w": 17, "uncl_w": 0, "topics": {"climate": 5, "china": 5, "middle-east-other": 4, "economy-global": 1, "us-politics": 1, "latin-america": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "lacroix", "total_w": 55, "intl_w": 17, "uncl_w": 0, "topics": {"middle-east-other": 5, "other": 5, "ukraine-russia": 3, "latin-america": 4}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "franceinfo", "total_w": 55, "intl_w": 4, "uncl_w": 0, "topics": {"ukraine-russia": 1, "us-politics": 1, "latin-america": 1, "other": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "spiegel", "total_w": 55, "intl_w": 18, "uncl_w": 0, "topics": {"latin-america": 6, "ukraine-russia": 3, "middle-east-other": 3, "europe-other": 3, "china": 2, "asia-other": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "bild", "total_w": 55, "intl_w": 12, "uncl_w": 0, "topics": {"europe-other": 10, "asia-other": 1, "ukraine-russia": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "faz", "total_w": 0, "intl_w": 0, "uncl_w": 0, "topics": {}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "tagesschau", "total_w": 55, "intl_w": 26, "uncl_w": 0, "topics": {"us-politics": 6, "europe-other": 5, "ukraine-russia": 3, "middle-east-other": 3, "china": 3, "latin-america": 5, "migration": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "tonline", "total_w": 55, "intl_w": 16, "uncl_w": 0, "topics": {"ukraine-russia": 10, "uk-politics": 5, "china": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "welt", "total_w": 55, "intl_w": 1, "uncl_w": 0, "topics": {"ukraine-russia": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "elmundo", "total_w": 55, "intl_w": 27, "uncl_w": 0, "topics": {"migration": 15, "latin-america": 9, "us-politics": 1, "china": 1, "ukraine-russia": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "eldiario", "total_w": 55, "intl_w": 14, "uncl_w": 0, "topics": {"latin-america": 6, "other": 3, "israel-gaza": 3, "us-politics": 1, "ukraine-russia": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "lavanguardia", "total_w": 55, "intl_w": 19, "uncl_w": 0, "topics": {"latin-america": 13, "us-politics": 6}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "corriere", "total_w": 55, "intl_w": 27, "uncl_w": 0, "topics": {"us-politics": 8, "other": 10, "eu-politics": 3, "latin-america": 3, "ukraine-russia": 2, "china": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "ilgiornale", "total_w": 55, "intl_w": 39, "uncl_w": 0, "topics": {"other": 10, "latin-america": 16, "us-politics": 7, "africa": 3, "ukraine-russia": 2, "middle-east-other": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "repubblica", "total_w": 55, "intl_w": 45, "uncl_w": 0, "topics": {"latin-america": 28, "china": 5, "middle-east-other": 3, "ukraine-russia": 6, "israel-gaza": 3}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "cbc", "total_w": 55, "intl_w": 33, "uncl_w": 0, "topics": {"latin-america": 21, "north-america": 5, "ukraine-russia": 4, "us-politics": 2, "europe-other": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "globeandmail", "total_w": 55, "intl_w": 33, "uncl_w": 0, "topics": {"latin-america": 10, "us-politics": 10, "north-america": 10, "china": 3}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "abcau", "total_w": 55, "intl_w": 14, "uncl_w": 0, "topics": {"china": 5, "asia-other": 4, "us-politics": 4, "latin-america": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "smh", "total_w": 55, "intl_w": 13, "uncl_w": 0, "topics": {"asia-other": 3, "us-politics": 7, "latin-america": 3}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "ctvnews", "total_w": 55, "intl_w": 20, "uncl_w": 0, "topics": {"north-america": 7, "europe-other": 5, "us-politics": 3, "ukraine-russia": 3, "economy-global": 1, "china": 1}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "nationalpost", "total_w": 55, "intl_w": 29, "uncl_w": 0, "topics": {"north-america": 10, "latin-america": 9, "china": 10}, "iv": "i3"}
+{"ts": "2026-12-31T10:39:48Z", "source": "ninenews", "total_w": 55, "intl_w": 7, "uncl_w": 0, "topics": {"other": 4, "asia-other": 3}, "iv": "i3"}
